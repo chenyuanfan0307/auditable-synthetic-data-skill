@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auditable Synthetic Data"
+  short_description: "Generate traceable synthetic engineering datasets."
+  default_prompt: "Use $auditable-synthetic-data to find verified public references and generate a reproducible, clearly labeled synthetic engineering dataset with a quality report."

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-07-14T03:51:28+00:00",
+  "generator_version": "1.0.0",
+  "data_origin": "synthetic",
+  "generation_route": "reference_calibrated",
+  "evidence_tier": "verified_reference",
+  "rows": 5000,
+  "seed": 20260714,
+  "algorithm": "empirical Gaussian copula with per-column latent AR(1) dependence",
+  "input": {
+    "profile": "examples\\metropt-3\\reference_profile.json",
+    "profile_sha256": "775aab43cca1d50c7170a2366ce1a88fa570827252e505cd642272aac32bf8d1"
+  },
+  "sources": [
+    {
+      "source_id": "SRC-METROPT3",
+      "source_type": "dataset",
+      "title": "MetroPT: A Benchmark dataset for predictive maintenance",
+      "organization": "Zenodo",
+      "url_or_doi": "https://doi.org/10.5281/zenodo.6854240",
+      "version_or_date": "2022-07-18",
+      "license": "CC BY 4.0",
+      "access_date": "2026-07-14",
+      "variables_supported": "timestamp; TP2; TP3; H1; DV_pressure; Reservoirs; Oil_temperature; Flowmeter; Motor_current; digital states; GPS fields",
+      "constraints_supported": "observed prefix-sample ranges only",
+      "verification_status": "verified",
+      "notes": "Record identity and license verified through Zenodo. The committed profile uses a 52,428,669-byte complete-line prefix sample with SHA-256 8efde62d2dfc9829344129551e8a1ae818af512073650c8a88b83d488e2a8d5a; it is not representative of the full dataset. Raw data are not redistributed."
+    }
+  ],
+  "outputs": {
+    "synthetic_data": "synthetic_data.csv",
+    "synthetic_data_sha256": "bb6583862f682a7e4ffc30fc7d1ba3092e5f413c4cdf024ae530d2dc1f67e29c",
+    "source_ledger": "source_ledger.csv",
+    "source_ledger_sha256": "2190d865950fadfad5c9f989d0988b27d3b5b0cd61551327c9ce36e7ff7a1f7c"
+  },
+  "limitations": [
+    "Statistical fidelity does not establish field validity.",
+    "Synthetic data must not be represented as field-collected measurements."
+  ]
+}

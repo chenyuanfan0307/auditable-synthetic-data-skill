@@ -1,0 +1,553 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-07-14T03:51:32+00:00",
+  "validation_route": "reference_calibrated",
+  "synthetic_sha256": "bb6583862f682a7e4ffc30fc7d1ba3092e5f413c4cdf024ae530d2dc1f67e29c",
+  "validation_input_sha256": "8efde62d2dfc9829344129551e8a1ae818af512073650c8a88b83d488e2a8d5a",
+  "rows": 5000,
+  "status": "PASS",
+  "thresholds": {
+    "ks": 0.15,
+    "mean_error": 0.1,
+    "std_error": 0.15,
+    "correlation_mae": 0.1,
+    "lag1_error": 0.1,
+    "missing_rate_error": 0.02,
+    "categorical_tvd": 0.1
+  },
+  "metrics": [
+    {
+      "metric": "disclosure.data_origin",
+      "value": 0.0,
+      "threshold": 0.0,
+      "status": "PASS",
+      "details": "0 means valid"
+    },
+    {
+      "metric": "disclosure.synthetic_record_id",
+      "value": 0.0,
+      "threshold": 0.0,
+      "status": "PASS",
+      "details": "0 means valid"
+    },
+    {
+      "metric": "TP2.ks",
+      "value": 0.0009945363503063402,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "TP2.mean_error",
+      "value": 6.921545795579107e-06,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "TP2.std_error",
+      "value": 8.46516510448933e-05,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "TP2.lag1_error",
+      "value": 0.03322807298140429,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "TP2.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "TP3.ks",
+      "value": 0.0010019165363625016,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "TP3.mean_error",
+      "value": 1.8755944716329883e-05,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "TP3.std_error",
+      "value": 0.0020530189402536547,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "TP3.lag1_error",
+      "value": 0.0017202286136789313,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "TP3.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "H1.ks",
+      "value": 0.0009983268333343953,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "H1.mean_error",
+      "value": 3.15570508992797e-05,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "H1.std_error",
+      "value": 8.654303056923284e-05,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "H1.lag1_error",
+      "value": 0.006144028559902037,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "H1.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "DV_pressure.ks",
+      "value": 0.0009908736363691676,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "DV_pressure.mean_error",
+      "value": 0.0009215924232455091,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "DV_pressure.std_error",
+      "value": 0.024772642330041783,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "DV_pressure.lag1_error",
+      "value": 0.05670923975554765,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "DV_pressure.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Reservoirs.ks",
+      "value": 0.0009925346345498465,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Reservoirs.mean_error",
+      "value": 1.0841239511590116e-05,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Reservoirs.std_error",
+      "value": 0.0007493318056187338,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Reservoirs.lag1_error",
+      "value": 0.0019848568657353516,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Reservoirs.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Oil_temperature.ks",
+      "value": 0.0009986918878795437,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Oil_temperature.mean_error",
+      "value": 2.5414208120561398e-05,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Oil_temperature.std_error",
+      "value": 0.0015713323103138295,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Oil_temperature.lag1_error",
+      "value": 0.001579432931793523,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Oil_temperature.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Flowmeter.ks",
+      "value": 0.000985373481221019,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Flowmeter.mean_error",
+      "value": 3.828368560197048e-05,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Flowmeter.std_error",
+      "value": 0.000817837001828891,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Flowmeter.lag1_error",
+      "value": 0.012789852916937683,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Flowmeter.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Motor_current.ks",
+      "value": 0.0010013263648477322,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Motor_current.mean_error",
+      "value": 0.0005149862896757613,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Motor_current.std_error",
+      "value": 0.0014116982762036716,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Motor_current.lag1_error",
+      "value": 0.017573934803008062,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Motor_current.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "COMP.categorical_tvd",
+      "value": 0.0010038026515128695,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "COMP.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "DV_eletric.categorical_tvd",
+      "value": 0.010393155227276837,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "DV_eletric.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Towers.categorical_tvd",
+      "value": 0.0014471236743956867,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Towers.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "MPG.categorical_tvd",
+      "value": 0.00019619734848712322,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "MPG.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "LPS.categorical_tvd",
+      "value": 0.0004103748501755036,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "LPS.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Pressure_switch.categorical_tvd",
+      "value": 0.0,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Pressure_switch.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Oil_level.categorical_tvd",
+      "value": 0.0,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Oil_level.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Caudal_impulses.categorical_tvd",
+      "value": 0.00046872030129171613,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "Caudal_impulses.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "gpsLong.ks",
+      "value": 0.0009825564769802009,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "gpsLong.mean_error",
+      "value": 0.0004320547031126883,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "gpsLong.std_error",
+      "value": 0.0018064032554352867,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "gpsLong.lag1_error",
+      "value": 0.005485809415423315,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "gpsLong.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "gpsLat.ks",
+      "value": 0.0010008761309085457,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "gpsLat.mean_error",
+      "value": 0.00043720750727819146,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "gpsLat.std_error",
+      "value": 0.0018162334203798993,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "gpsLat.lag1_error",
+      "value": 0.0064752590210994665,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "gpsLat.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "gpsSpeed.ks",
+      "value": 0.0009726209091074356,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "gpsSpeed.mean_error",
+      "value": 0.004194638940451183,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "gpsSpeed.std_error",
+      "value": 0.0293747569025075,
+      "threshold": 0.15,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "gpsSpeed.lag1_error",
+      "value": 0.023981449535667165,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "gpsSpeed.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "gpsQuality.categorical_tvd",
+      "value": 0.002321471899926375,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "gpsQuality.missing_rate_error",
+      "value": 0.0,
+      "threshold": 0.02,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "metric": "numeric.correlation_mae",
+      "value": 0.09211806086708368,
+      "threshold": 0.1,
+      "status": "PASS",
+      "details": ""
+    }
+  ],
+  "disclaimer": "Statistical fidelity does not establish field validity."
+}
